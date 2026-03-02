@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Report</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="header">
+            <h1>Security Analysis Report</h1>
+            <p>Vulnerability Severity Overview</p>
+        </div>
+
+        <canvas id="severityChart"></canvas>
+
+        <div class="stats">
+            <div class="stat high">
+                <h2 id="highCount">0</h2>
+                <p>High Severity</p>
+            </div>
+            <div class="stat medium">
+                <h2 id="mediumCount">0</h2>
+                <p>Medium Severity</p>
+            </div>
+            <div class="stat low">
+                <h2 id="lowCount">0</h2>
+                <p>Low Severity</p>
+            </div>
+        </div>
+
+        <pre id="report"></pre>
+
+        <button onclick="downloadReport()">Download Full Report</button>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

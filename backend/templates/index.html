@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Android Security Scanner</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <div class="header">
+            <h1>Android Security Scanner</h1>
+            <p>Static Analysis using MobSF</p>
+        </div>
+
+        <input type="file" id="apkFile" accept=".apk">
+        <br><br>
+
+        <button onclick="uploadAPK()">Upload APK</button>
+        <button onclick="scanAPK()">Start Scan</button>
+
+        <p id="status"></p>
+
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

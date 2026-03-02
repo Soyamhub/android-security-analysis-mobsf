@@ -1,0 +1,24 @@
+{
+    "apk": "",
+    "tool": "MobSF",
+    "analysis_type": "Static Analysis",
+    "vulnerabilities": {
+        "High": [
+            "Hardcoded API keys",
+            "Insecure data storage"
+        ],
+        "Medium": [
+            "Exported activity",
+            "Insecure WebView"
+        ],
+        "Low": [
+            "Debuggable enabled"
+        ]
+    },
+    "summary": {
+        "High": 2,
+        "Medium": 2,
+        "Low": 1
+    },
+    "status": "Completed"
+}
